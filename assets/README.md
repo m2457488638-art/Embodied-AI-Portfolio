@@ -17,6 +17,9 @@
 | [go2-arm-ppo-demo.mp4](go2-arm-ppo-demo.mp4) | Go2 搭载机械臂的 PPO 仿真行走视频 | `飞书20261111-200624.mp4`；60.84 秒，960 × 540，30 fps |
 | [go2-arm-ppo-demo.jpg](go2-arm-ppo-demo.jpg) | Go2 仿真视频封面 | 对应视频第 20 秒的画面，未裁剪 |
 | [go2-arm-ppo-sim.png](go2-arm-ppo-sim.png) | Go2 + 机械臂 PPO 训练环境截图 | 原始训练环境截图 |
+| [wheeled-so101-teleoperation.webp](wheeled-so101-teleoperation.webp) | 轮式机器人与 SO-101 主从遥操作实验平台 | 原始实物图片，640 × 360 |
+| [wheeled-so101-demo.mp4](wheeled-so101-demo.mp4) | 轮式平台与 SO-101 机械臂操作演示 | `飞书20261201-131251.mp4`；60.05 秒，1280 × 720，120 fps |
+| [wheeled-so101-demo.jpg](wheeled-so101-demo.jpg) | 轮式机器人视频封面 | 对应视频约第 48.04 秒的画面，未裁剪 |
 
 G1 遥操作视频展示示范采集过程，自主执行视频使用 ACT。视频时长与分辨率由媒体文件读取，真机成功率采用主页评估表中的统计结果。
 
@@ -26,6 +29,7 @@ G1 遥操作视频展示示范采集过程，自主执行视频使用 ACT。视�
 - G1 全身运动控制项目位于模仿学习项目之后，单独展示乒乓球对打视频。
 - SSDP3 架构图和 Isaac Sim 场景截图直接显示在相应项目下。
 - Go2 项目位于桌面 Isaac Sim 场景项目前，使用可点击视频封面，并直接展示训练环境截图。
+- 轮式机器人与 SO-101 项目位于 Go2 仿真项目之前，展示可点击视频封面及平台实物图。
 - 上传或更新时保持根目录 `README.md` 和本目录的相对层级。
 - 日后替换视频时，检查链接与封面是否同步更新。
 

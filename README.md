@@ -8,11 +8,11 @@
 
 围绕机器人操作与运动控制开展算法研究及工程实践，关注视觉与三维点云条件下的动作策略学习、扩散策略加速、强化学习运动控制，以及真实机器人上的数据采集、训练与部署。
 
-本作品集集中展示五个项目：Unitree G1 双臂模仿学习、Unitree G1 全身运动控制与乒乓球对打、SSDP3 单步三维扩散策略、Go2 搭载机械臂的强化学习运动控制，以及 Isaac Sim 机器人操作场景仿真。
+本作品集集中展示六个项目：Unitree G1 双臂模仿学习、Unitree G1 全身运动控制与乒乓球对打、SSDP3 单步三维扩散策略、轮式机器人搭建与 SO-101 主从臂遥操作、Go2 搭载机械臂的强化学习运动控制，以及 Isaac Sim 机器人操作场景仿真。
 
-**项目导航：** [01 / G1 真机模仿学习](#g1) · [02 / G1 全身控制与乒乓球](#g1-whole-body) · [03 / SSDP3](#ssdp3) · [04 / Go2 + 机械臂 PPO](#go2-ppo) · [05 / Isaac Sim](#isaac-sim) · [技术技能](#skills) · [联系](#contact)
+**项目导航：** [01 / G1 真机模仿学习](#g1) · [02 / G1 全身控制与乒乓球](#g1-whole-body) · [03 / SSDP3](#ssdp3) · [04 / 轮式机器人 + SO-101](#wheeled-so101) · [05 / Go2 + 机械臂 PPO](#go2-ppo) · [06 / Isaac Sim](#isaac-sim) · [技术技能](#skills) · [联系](#contact)
 
-**展示内容：** G1 真机遥操作与 ACT 自主执行、G1 全身控制与乒乓球对打演示、SSDP3 算法结构与实验结果、Go2 强化学习仿真行走，以及 Isaac Sim 桌面操作场景。
+**展示内容：** G1 真机遥操作与 ACT 自主执行、G1 全身控制与乒乓球对打演示、SSDP3 算法结构与实验结果、轮式机器人与 SO-101 主从遥操作平台、Go2 强化学习仿真行走，以及 Isaac Sim 桌面操作场景。
 
 ## Projects at a Glance
 
@@ -21,6 +21,7 @@
 | **Unitree G1 双臂模仿学习** | 如何将遥操作示范转化为可在机器人上执行的操作策略 | 三视角数据、ACT / DP / DP3、DDS 部署 |
 | **Unitree G1 全身运动控制** | 如何实现全身运动控制与人机乒乓球对打 | 运动控制算法研究、全身控制、乒乓球演示 |
 | **SSDP3 单步三维扩散策略** | 如何减少三维扩散策略的去噪调用次数与预测耗时 | 点云表征、Conditional Mamba U-Net、一致性蒸馏 |
+| **轮式机器人 + SO-101 主从臂遥操作** | 如何搭建轮式操作平台并采集机械臂示范数据 | 平台搭建、主从臂遥操作、数据采集、策略训练 |
 | **Go2 + 机械臂强化学习运动控制** | 如何在机械臂保持固定姿态时训练四足行走策略 | PPO、稳定行走、给定路径跟踪、仿真验证 |
 | **Isaac Sim 场景仿真** | 如何构建可重复重置、可检查任务判定逻辑的桌面环境 | G1 / Dex1、场景配置、物体随机化、稳定入箱判定 |
 
@@ -28,6 +29,7 @@
 
 - Robot Learning & Manipulation
 - Humanoid Whole-Body Control
+- Leader–Follower Teleoperation
 - Imitation Learning：ACT / Diffusion Policy / DP3
 - 3D Point Cloud Representation Learning
 - Diffusion Policy Acceleration
@@ -180,9 +182,39 @@ ACT、DP 与 DP3 的结果对应表中任务，其中 DP3 使用不同任务，�
 
 ---
 
+<a id="wheeled-so101"></a>
+
+## 04 / 轮式机器人搭建与 SO-101 主从臂遥操作
+
+**平台：** 轮式机器人 · SO-101 主从机械臂
+
+### 项目介绍
+
+- 完成轮式机器人平台搭建，并集成 SO-101 机械臂。
+- 使用两台 SO-101 分别作为主臂与从臂，构建主从臂遥操作流程，采集机器人操作示范数据。
+- 基于采集的示范数据开展策略训练。
+
+### 平台与机械臂操作演示
+
+[![轮式机器人平台与 SO-101 机械臂操作演示视频封面](assets/wheeled-so101-demo.jpg)](assets/wheeled-so101-demo.mp4)
+
+[观看轮式机器人操作视频 · 60.05 秒](assets/wheeled-so101-demo.mp4)
+
+*封面取自视频约第 48.04 秒，视频保持上传素材的原始内容与时长。*
+
+### 实物展示
+
+![轮式机器人与 SO-101 主从臂遥操作实验平台实物图](assets/wheeled-so101-teleoperation.webp)
+
+**工作流程：** 主臂操作 → 从臂执行 → 操作示范采集 → 策略训练。
+
+[返回顶部](#top)
+
+---
+
 <a id="go2-ppo"></a>
 
-## 04 / Go2 搭载机械臂的强化学习运动控制
+## 05 / Go2 搭载机械臂的强化学习运动控制
 
 **时间：** 2026.07–2026.08  
 **技术栈：** PPO · Isaac Sim · Unitree Go2 · Reinforcement Learning
@@ -212,7 +244,7 @@ ACT、DP 与 DP3 的结果对应表中任务，其中 DP3 使用不同任务，�
 
 <a id="isaac-sim"></a>
 
-## 05 / Isaac Sim 机器人操作场景仿真
+## 06 / Isaac Sim 机器人操作场景仿真
 
 **时间：** 2026.06–2026.08  
 **技术栈：** NVIDIA Isaac Sim · Python · Robot Simulation
@@ -244,7 +276,7 @@ ACT、DP 与 DP3 的结果对应表中任务，其中 DP3 使用不同任务，�
 | Robot Learning | ACT · Diffusion Policy · DP3 |
 | Reinforcement Learning | PPO · Quadruped Locomotion |
 | 3D Vision | RGB-D · Point Cloud · PointNet |
-| Robot Platforms | Unitree G1 / Dex1 · Unitree Go2 · Franka Research 3 |
+| Robot Platforms | Unitree G1 / Dex1 · Unitree Go2 · Franka Research 3 · SO-101 |
 | Simulation | NVIDIA Isaac Sim |
 | Deployment & Data | XR Teleoperate · LeRobot · DDS · Zarr |
 
