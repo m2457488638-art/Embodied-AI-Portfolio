@@ -44,6 +44,10 @@
 
 ### G1 / Dex1 视觉抓放
 
+[**GitHub 开源仓库**](https://github.com/m2457488638-art/G1-Agent-Skills) · [**观看演示视频（1 分 10 秒）**](https://github.com/m2457488638-art/G1-Agent-Skills/blob/main/assets/g1-demo.mp4)
+
+[![G1 在 Isaac Lab 中抓取红色方块并移向黄色方框，点击观看演示](https://raw.githubusercontent.com/m2457488638-art/G1-Agent-Skills/main/assets/preview.jpg)](https://github.com/m2457488638-art/G1-Agent-Skills/blob/main/assets/g1-demo.mp4)
+
 在宇树官方 Isaac Lab 红方块任务中，使用 Codex Skill 将自然语言指令拆解为观察、定位、抓取、搬运和释放。多模态模型从头部和双腕图像中选取目标像素，Python 程序结合深度与相机参数计算抓取位置，并控制夹爪执行动作。
 
 一次右手抓放仿真中，红块抬升 8.52 cm，放置误差为 3.11 mm。撤手后，程序根据方块的位置和朝向确认其完整落在黄色方框内。
